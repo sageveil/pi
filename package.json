@@ -1,6 +1,6 @@
 {
   "name": "@sageveil/pi",
-  "version": "0.2.12",
+  "version": "0.2.13",
   "description": "Sageveil TUI theme and statusline for Pi Coding Agent.",
   "license": "MIT",
   "type": "module",
@@ -22,9 +22,6 @@
     "themes/sageveil.json",
     "README.md"
   ],
-  "dependencies": {
-    "@sageveil/palette": "^0.2.3"
-  },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*",
     "@earendil-works/pi-tui": "*"
